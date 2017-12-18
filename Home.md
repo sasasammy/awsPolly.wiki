@@ -6,3 +6,5 @@ A simple AWS toy project to convert Text/personal note to audio file (or TTS -Te
 
 Screenshot: (click to download)
 [[ awsPolly_URL.jpg ]]
+
+See it in action: try this URL, at https://s3.amazonaws.com/yshen-pollywebsite/index.html

@@ -3,5 +3,4 @@ Welcome to the awsPolly wiki!
 A simple AWS toy project to convert Text/personal note to audio file (or TTS -Text-To-Speech)
 
 Screenshot:
- ![Interceptors Diagram]
-https://github.com/sasasammy/awsPolly/blob/master/awsPolly_URL.jpg
+[[awsPolly_URL.jpg]]
